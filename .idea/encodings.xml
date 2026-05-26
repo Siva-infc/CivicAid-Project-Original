@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/Backend/apigateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Backend/applicationservice/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Backend/authentication/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Backend/citizenservice/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Backend/complianceservice/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Backend/disbursementservice/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Backend/discoveryserver/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Backend/notificationservice/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Backend/programservice/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Backend/reportservice/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Backend/userservice/src/main/java" charset="UTF-8" />
+  </component>
+</project>
